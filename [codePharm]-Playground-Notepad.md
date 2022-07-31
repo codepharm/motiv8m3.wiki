@@ -4,3 +4,7 @@
 
 Recommend standardize branch naming convention:
 Example: git checkout -b add/7-exclamation-mark 
+
+NOTES for Terminal
+pwd- present working directory
+git checkout main ('main' is branch)
