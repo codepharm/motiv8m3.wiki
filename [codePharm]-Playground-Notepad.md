@@ -7,4 +7,4 @@ Example: git checkout -b add/7-exclamation-mark
 
 NOTES for Terminal
 pwd- present working directory
-git checkout main ('main' is branch)
+git checkout main ('main' is a branch)
