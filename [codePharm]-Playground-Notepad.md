@@ -14,27 +14,26 @@
 
 ## Format
 ### **Format for creating a branch:** 
-State an action, the ticket# you’re working on, and a short description.
-<br>
+State an action, the ticket# you’re working on, and a short description.<br>
 Example: git checkout -b _add/11-background-color_
 
 ### **Commit Message Style: Present-Tense Imperative Style** 
-Type out the message as if you’re telling your code to do something.
-Example: git commit -m “_add background color_”
+Type out the message as if you’re telling your code to do something.<br>
+Example: git commit -m “_add background color_”<br>
 Good Practice: Match branch name to commit message name.
 
 ### **Format for pull-request comment: **
-Say what you did, where you did it, and include the file name.
-Example: “I added the font color for h1 tag in the index.html file.”
+Say what you did, where you did it, and include the file name.<br>
+Example: “I added the font color for h1 tag in the index.html file.”<br>
 Good Practice: Link your pull requests to your tickets before requesting code review
 
 ### **Format for review/approval comments:**
-Just short summary of how you reviewed and verified the changes (depending on complexity)
-Example1: “Pulled down this branch. Use live server to verify changes (optional to specify changes here).”
+Just short summary of how you reviewed and verified the changes (depending on complexity)<br>
+Example1: “Pulled down this branch. Use live server to verify changes (optional to specify changes here).”<br>
 Example2: “Pulled down this branch. Use live server to verify changes (added font color to h1 tag hello world) and viewed post on repo discussion board.”
 
 ### **Adding a FORGOTTEN file to your most recent commit:**
-git add forgotten-file-name
+git add forgotten-file-name<br>
 git commit –amend
 
 ### **UNDO most recent commit:**
