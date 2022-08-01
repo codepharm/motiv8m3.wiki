@@ -1,6 +1,6 @@
 [Git Cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) | [Git Tutorials](https://www.atlassian.com/git/tutorials) | [MDN Web Docs](https://developer.mozilla.org/)
 
-## Good Practice :P 
+## General Good Practice :P 
 * Before you work on tickets, make sure your main/master branch is up to date with the remote repo’s main/master.
 * Clean up your local repo (delete any old branches/issues that were already merged/closed). 
 * Check that project board is up to date. 
@@ -32,6 +32,7 @@ Just short summary of how you reviewed and verified the changes (depending on co
 Example1: “Pulled down this branch. Use live server to verify changes (optional to specify changes here).”<br>
 Example2: “Pulled down this branch. Use live server to verify changes (added font color to h1 tag hello world) and viewed post on repo discussion board.”
 
+## Stuff we want to know :P
 **Adding a FORGOTTEN file to your most recent commit:**<br>
 git add _forgotten-file-name_<br>
 git commit –amend<br><br>
