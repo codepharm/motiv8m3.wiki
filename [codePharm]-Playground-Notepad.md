@@ -5,7 +5,7 @@
 * Clean up your local repo (delete any old branches/issues that were already merged/closed). 
 * Check that project board is up to date. 
 * IMPORTANT: Create a branch in your local repo first before you make any changes (git checkout -b branch-name).
-Terminal Good Practice ^_^
+## Terminal Good Practice ^_^
 1.	pwd (always check you’re in the correct directory)
 2.	git status (always check for unstaged changes and commits)
 3.	git branch (always check the branch you’re on and update/clean up your tree)
