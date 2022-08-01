@@ -12,29 +12,30 @@
 4.	git pull (always check if you’re up to date with remote repo)
 5.	Use git switch _branch-name-of-PR_ instead of git pull when reviewing pull requests
 
-**Format for creating a branch:** 
+## Format
+### **Format for creating a branch:** 
 State an action, the ticket# you’re working on, and a short description.
 Example: git checkout -b _add/11-background-color_
 
-**Commit Message Style: Present-Tense Imperative Style** 
+### **Commit Message Style: Present-Tense Imperative Style** 
 Type out the message as if you’re telling your code to do something.
 Example: git commit -m “_add background color_”
 Good Practice: Match branch name to commit message name.
 
-**Format for pull-request comment: **
+### **Format for pull-request comment: **
 Say what you did, where you did it, and include the file name.
 Example: “I added the font color for h1 tag in the index.html file.”
 Good Practice: Link your pull requests to your tickets before requesting code review
 
-**Format for review/approval comments:**
+### **Format for review/approval comments:**
 Just short summary of how you reviewed and verified the changes (depending on complexity)
 Example1: “Pulled down this branch. Use live server to verify changes (optional to specify changes here).”
 Example2: “Pulled down this branch. Use live server to verify changes (added font color to h1 tag hello world) and viewed post on repo discussion board.”
 
-**Adding a FORGOTTEN file to your most recent commit:**
+### **Adding a FORGOTTEN file to your most recent commit:**
 git add forgotten-file-name
 git commit –amend
 
-**UNDO most recent commit:**
+### **UNDO most recent commit:**
 git reset HEAD~
 
