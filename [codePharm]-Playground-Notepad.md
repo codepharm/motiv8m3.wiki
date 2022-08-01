@@ -33,7 +33,7 @@ Example1: “Pulled down this branch. Use live server to verify changes (optiona
 Example2: “Pulled down this branch. Use live server to verify changes (added font color to h1 tag hello world) and viewed post on repo discussion board.”
 
 ### **Adding a FORGOTTEN file to your most recent commit:**
-git add forgotten-file-name<br>
+git add _forgotten-file-name_<br>
 git commit –amend
 
 ### **UNDO most recent commit:**
