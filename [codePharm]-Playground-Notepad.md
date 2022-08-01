@@ -1,10 +1,40 @@
 [Git Cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) | [Git Tutorials](https://www.atlassian.com/git/tutorials) | [MDN Web Docs](https://developer.mozilla.org/)
 
-`Click [EDIT] @ Top Right to start making changes`
+**Good Practice** :P 
+Before you work on tickets, make sure your main/master branch is up to date with the remote repo’s main/master.
+Clean up your local repo (delete any old branches/issues that were already merged/closed). 
+Check that project board is up to date. 
+IMPORTANT: Create a branch in your local repo first before you make any changes (git checkout -b branch-name).
+Terminal Good Practice ^_^
+1.	pwd (always check you’re in the correct directory)
+2.	git status (always check for unstaged changes and commits)
+3.	git branch (always check the branch you’re on and update/clean up your tree)
+4.	git pull (always check if you’re up to date with remote repo)
+5.	Use git switch _branch-name-of-PR_ instead of git pull when reviewing pull requests
 
-Recommend standardize branch naming convention:
-Example: git checkout -b add/7-exclamation-mark 
+**Format for creating a branch:** 
+State an action, the ticket# you’re working on, and a short description.
+Example: git checkout -b _add/11-background-color_
 
-NOTES for Terminal
-pwd- present working directory
-git checkout main ('main' is a branch)
+**Commit Message Style: Present-Tense Imperative Style** 
+Type out the message as if you’re telling your code to do something.
+Example: git commit -m “_add background color_”
+Good Practice: Match branch name to commit message name.
+
+**Format for pull-request comment: **
+Say what you did, where you did it, and include the file name.
+Example: “I added the font color for h1 tag in the index.html file.”
+Good Practice: Link your pull requests to your tickets before requesting code review
+
+**Format for review/approval comments:**
+Just short summary of how you reviewed and verified the changes (depending on complexity)
+Example1: “Pulled down this branch. Use live server to verify changes (optional to specify changes here).”
+Example2: “Pulled down this branch. Use live server to verify changes (added font color to h1 tag hello world) and viewed post on repo discussion board.”
+
+**Adding a FORGOTTEN file to your most recent commit:**
+git add forgotten-file-name
+git commit –amend
+
+**UNDO most recent commit:**
+git reset HEAD~
+
