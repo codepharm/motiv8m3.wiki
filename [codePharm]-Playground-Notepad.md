@@ -1,6 +1,6 @@
 [Git Cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) | [Git Tutorials](https://www.atlassian.com/git/tutorials) | [MDN Web Docs](https://developer.mozilla.org/)
 
-**Good Practice** :P 
+# **Good Practice** :P 
 Before you work on tickets, make sure your main/master branch is up to date with the remote repo’s main/master.
 Clean up your local repo (delete any old branches/issues that were already merged/closed). 
 Check that project board is up to date. 
