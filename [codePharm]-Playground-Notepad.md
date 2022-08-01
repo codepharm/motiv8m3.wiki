@@ -1,10 +1,10 @@
 [Git Cheatsheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) | [Git Tutorials](https://www.atlassian.com/git/tutorials) | [MDN Web Docs](https://developer.mozilla.org/)
 
 # **Good Practice** :P 
-Before you work on tickets, make sure your main/master branch is up to date with the remote repo’s main/master.
-Clean up your local repo (delete any old branches/issues that were already merged/closed). 
-Check that project board is up to date. 
-IMPORTANT: Create a branch in your local repo first before you make any changes (git checkout -b branch-name).
+* Before you work on tickets, make sure your main/master branch is up to date with the remote repo’s main/master.
+* Clean up your local repo (delete any old branches/issues that were already merged/closed). 
+* Check that project board is up to date. 
+* IMPORTANT: Create a branch in your local repo first before you make any changes (git checkout -b branch-name).
 Terminal Good Practice ^_^
 1.	pwd (always check you’re in the correct directory)
 2.	git status (always check for unstaged changes and commits)
