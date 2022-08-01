@@ -6,15 +6,16 @@
 * Check that project board is up to date. 
 * IMPORTANT: Create a branch in your local repo first before you make any changes (git checkout -b branch-name).
 ## Terminal Good Practice ^_^
-1.	pwd (always check you’re in the correct directory)
-2.	git status (always check for unstaged changes and commits)
-3.	git branch (always check the branch you’re on and update/clean up your tree)
-4.	git pull (always check if you’re up to date with remote repo)
-5.	Use git switch _branch-name-of-PR_ instead of git pull when reviewing pull requests
+* pwd (always check you’re in the correct directory)
+* git status (always check for unstaged changes and commits)
+* git branch (always check the branch you’re on and update/clean up your tree)
+* git pull (always check if you’re up to date with remote repo)
+* Use git switch _branch-name-of-PR_ instead of git pull when reviewing pull requests
 
 ## Format
 ### **Format for creating a branch:** 
 State an action, the ticket# you’re working on, and a short description.
+<br>
 Example: git checkout -b _add/11-background-color_
 
 ### **Commit Message Style: Present-Tense Imperative Style** 
