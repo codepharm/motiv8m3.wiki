@@ -26,11 +26,11 @@ Good Practice: Match branch name to commit message name.
 ### Format for pull-request comment: 
 Say what you did, where you did it, and include the file name.<br>
 Example: “I added the font color for h1 tag in the index.html file.”<br>
-Good Practice: Link your pull requests to your tickets before requesting code review
-Good Practice: 
--Start the PR name with the ticket/issue number in brackets
--Use plain text to describe what the PR changes
--Be more detailed than the branch name, but still concise
+Good Practice: Link your pull requests to your tickets before requesting code review <br>
+Good Practice: <br> 
+* Start the PR name with the ticket/issue number in brackets
+* Use plain text to describe what the PR changes
+* Be more detailed than the branch name, but still concise
 
 ### Format for review/approval comments:
 Just short summary of how you reviewed and verified the changes (depending on complexity)<br>
